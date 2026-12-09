@@ -717,3 +717,17 @@ body {
   background-color: #fee2e2;
   color: #b91c1c;
 }
+/* Прижимаем подвал к нижнему краю экрана на коротких страницах */
+.app-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-layout > main {
+  flex: 1;
+}
+
+.site-footer {
+  margin-top: auto;
+}
