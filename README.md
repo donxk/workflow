@@ -83,9 +83,12 @@ npm run build            # Production-сборка
 ### Карточка кружка и онлайн-запись
 ![Карточка кружка](public/screenshots/club-detail.png)
 
-### Личный кабинет и записи
+### Личный кабинет
 ![Личный кабинет](public/screenshots/profile.png)
+
+### Мои записи
 ![Мои записи](public/screenshots/bookings.png)
+
 
 ### Панель администратора
 ![Панель администратора](public/screenshots/admin.png)
