@@ -73,7 +73,22 @@ npm run build            # Production-сборка
 - Production URL: https://workflow-ten-wine.vercel.app/
 
 ## Скриншоты интерфейса
-*(Добавьте сюда скриншоты главной страницы, каталога, карточки кружка, личного кабинета и админ-панели в папку `public/screenshots/`)*
+
+### Главная страница
+![Главная страница](public/screenshots/home.png)
+
+### Каталог кружков
+![Каталог кружков](public/screenshots/catalog.png)
+
+### Карточка кружка и онлайн-запись
+![Карточка кружка](public/screenshots/club-detail.png)
+
+### Личный кабинет и записи
+![Личный кабинет](public/screenshots/profile.png)
+![Мои записи](public/screenshots/bookings.png)
+
+### Панель администратора
+![Панель администратора](public/screenshots/admin.png)
 
 ## Известные ограничения
 - Онлайн-оплата и SMS-уведомления вынесены в Feature Flags (`app/shared/utils/featureFlags.ts`) и работают в демонстрационном режиме.
