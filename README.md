@@ -18,21 +18,22 @@
 ## Архитектура проекта (Feature-Based)
 ```text
 app/
-├── features/          # Изолированные бизнес-модули (bookings, children, clubs)
-│   ├── components/    # UI-компоненты модуля
-│   ├── composables/   # Реактивная логика (useClubs, useBookingForm)
+├── features/          # Бизнес-модули (bookings, children, clubs)
+│   ├── components/    # UI-компоненты модулей
+│   ├── composables/   # Реактивная логика (useClubs, useBookings)
 │   ├── services/      # Слой работы с API (\$fetch)
-│   └── types/         # Строгие TypeScript-интерфейсы и Type Guards
-├── shared/            # Переиспользуемые компоненты (BaseButton, BaseInput, BaseModal), утилиты, Feature Flags
-├── pages/             # Страницы приложения (catalog, clubs/[id], bookings, children, admin, profile, login, register)
-└── middleware/        # Защита маршрутов (auth.ts)
+│   └── types/         # TypeScript-интерфейсы и Type Guards
+├── shared/            # Общие компоненты (BaseModal, BaseSelect) и утилиты
+├── pages/             # Страницы (catalog, clubs/[id], bookings, admin, profile)
+└── middleware/        # Защита маршрутов (auth.ts, admin.ts)
 server/
 ├── api/               # REST API эндпоинты (auth, clubs, bookings, children)
-└── utils/             # Подключение Prisma Client, Zod-схемы, Rate Limiting
+└── utils/             # Prisma Client, Zod-валидация, Rate Limiting
 prisma/
 └── schema.prisma      # Схема моделей User, Club, Booking, Child
 tests/                 # E2E-тесты Playwright
 ```
+
 
 ## Установка и локальный запуск
 1. Установите зависимости:
@@ -69,7 +70,7 @@ npm run build            # Production-сборка
 ```
 
 ## Ссылка на опубликованный сайт
-- Production URL: https://vercel.app
+- Production URL: https://workflow-ten-wine.vercel.app/
 
 ## Скриншоты интерфейса
 *(Добавьте сюда скриншоты главной страницы, каталога, карточки кружка, личного кабинета и админ-панели в папку `public/screenshots/`)*
