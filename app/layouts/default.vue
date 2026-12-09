@@ -7,16 +7,17 @@
     </main>
 
     <footer class="site-footer">
-      <div class="footer-inner">
-        <div>
-          <strong>WorkFlow</strong> — сервис онлайн-записи детей в кружки и секции
-        </div>
-        <div class="footer-links">
-          <NuxtLink to="/catalog">Каталог</NuxtLink>
-          <NuxtLink to="/bookings">Мои записи</NuxtLink>
-          <NuxtLink to="/profile">Личный кабинет</NuxtLink>
-        </div>
-      </div>
-    </footer>
+  <div class="footer-inner">
+    <div>
+      <strong>WorkFlow</strong> — учебный full-stack проект (Nuxt 4, TypeScript, PostgreSQL) · 2026
+    </div>
+    <div class="footer-links">
+      <NuxtLink to="/catalog">Каталог</NuxtLink>
+      <NuxtLink to="/bookings">Мои записи</NuxtLink>
+      <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+    </div>
+  </div>
+</footer>
+
   </div>
 </template>
