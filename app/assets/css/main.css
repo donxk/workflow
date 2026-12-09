@@ -333,3 +333,313 @@ li {
     padding: 20px 14px 48px;
   }
 }
+/* Улучшенная типографика внутри карточек каталога */
+.club-card p:first-of-type {
+  display: inline-block;
+  background-color: #eff6ff;
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+
+.club-card h3 {
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.club-card p {
+  font-size: 14px;
+  color: #475569;
+  margin-bottom: 6px;
+}
+
+.club-card a {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 12px;
+  padding: 8px 16px;
+  background-color: #f1f5f9;
+  color: #0f172a;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+
+.club-card a:hover {
+  background-color: #2563eb;
+  color: #ffffff;
+}
+:root {
+  --radius: 20px;
+}
+
+.club-card,
+.auth-card {
+  border-radius: 20px;
+}
+
+input,
+select,
+textarea,
+button,
+.btn-primary,
+.btn-secondary,
+header a,
+nav a {
+  border-radius: 14px;
+}
+
+li {
+  border-radius: 16px;
+}
+/* Кастомный скруглённый select */
+.custom-select {
+  position: relative;
+}
+
+.custom-select-trigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 14px;
+  font-size: 15px;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+}
+
+.custom-select-trigger:hover:not(:disabled) {
+  background: var(--surface);
+  border-color: #cbd5e1;
+}
+
+.custom-select-arrow {
+  color: var(--text-muted);
+  transition: transform 0.15s ease;
+}
+
+.custom-select-arrow.open {
+  transform: rotate(180deg);
+}
+
+.custom-select-menu {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 6px;
+  box-shadow: 0 12px 28px rgba(15, 23, 42, 0.12);
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  z-index: 20;
+}
+
+.custom-select-option {
+  width: 100%;
+  justify-content: flex-start;
+  padding: 9px 12px;
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  background: transparent;
+  border-radius: 10px;
+}
+
+.custom-select-option:hover:not(:disabled) {
+  background: #eff6ff;
+  color: var(--primary);
+}
+
+.custom-select-option.active {
+  background: var(--primary);
+  color: #ffffff;
+}
+body {
+  background-color: #f8fafc;
+  background-image:
+    radial-gradient(at 15% 0%, rgba(37, 99, 235, 0.08) 0px, transparent 50%),
+    radial-gradient(at 85% 10%, rgba(14, 165, 233, 0.08) 0px, transparent 50%),
+    radial-gradient(#cbd5e1 0.85px, transparent 0.85px);
+  background-size: 100% 100%, 100% 100%, 24px 24px;
+  background-attachment: fixed;
+}
+/* Подвал сайта */
+.site-footer {
+  margin-top: 64px;
+  background: var(--surface);
+  border-top: 1px solid var(--border);
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.footer-inner {
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 24px 20px;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.footer-links {
+  display: flex;
+  gap: 18px;
+}
+
+.footer-links a {
+  color: var(--text-muted);
+  text-decoration: none;
+}
+
+.footer-links a:hover {
+  color: var(--primary);
+}
+.step-badge {
+  display: inline-block;
+  background: #eff6ff;
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.features-grid .club-card p:first-of-type {
+  display: block;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 14px;
+  font-weight: 400;
+  padding: 0;
+  border-radius: 0;
+  margin: 0;
+}
+/* Адаптация интерфейса для смартфонов и планшетов */
+@media (max-width: 768px) {
+  header > div,
+  header nav {
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  header nav {
+    width: 100%;
+    overflow-x: auto;
+    flex-wrap: nowrap;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    padding-bottom: 4px;
+  }
+
+  header nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  header a,
+  nav a {
+    white-space: nowrap;
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+
+  main {
+    padding: 20px 14px 48px;
+  }
+
+  h1 {
+    font-size: 24px;
+  }
+
+  h2 {
+    font-size: 19px;
+  }
+
+  /* Hero-баннер на телефоне */
+  .hero-banner {
+    padding: 28px 20px;
+    border-radius: 18px;
+  }
+
+  .hero-banner h1 {
+    font-size: 26px;
+    line-height: 1.25;
+  }
+
+  .hero-banner p {
+    font-size: 15px;
+    margin-bottom: 20px;
+  }
+
+  .hero-actions {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .btn-primary,
+  .btn-secondary {
+    width: 100%;
+    justify-content: center;
+    padding: 12px 16px;
+  }
+
+  /* Сетка карточек в 1 колонку */
+  .features-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .club-card {
+    padding: 16px;
+  }
+
+  /* Формы входа, регистрации и записи (16px убирает зум на iPhone) */
+  .auth-card {
+    margin: 16px auto;
+    padding: 24px 18px;
+  }
+
+  input,
+  select,
+  textarea,
+  .custom-select-trigger {
+    font-size: 16px;
+    padding: 12px 14px;
+  }
+
+  form button[type="submit"] {
+    width: 100%;
+    padding: 12px 16px;
+  }
+
+  /* Подвал сайта на телефоне */
+  .site-footer {
+    margin-top: 40px;
+  }
+
+  .footer-inner {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 14px;
+    gap: 12px;
+  }
+
+  .footer-links {
+    flex-wrap: wrap;
+    gap: 14px;
+  }
+}

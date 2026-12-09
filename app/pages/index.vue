@@ -5,10 +5,30 @@ useSeoMeta({
 })
 
 const categories = [
-  { title: 'Робототехника и IT', icon: '🤖', desc: 'Программирование, конструирование и 3D-моделирование' },
-  { title: 'Спорт и танцы', icon: '⚽', desc: 'Футбол, плавание, гимнастика и современные танцы' },
-  { title: 'Творчество и музыка', icon: '🎨', desc: 'Рисование, вокал, игра на инструментах и театр' },
-  { title: 'Языки и наука', icon: '🚀', desc: 'Английский язык, шахматы, ментальная арифметика' }
+  {
+    title: 'Робототехника и IT',
+    desc: 'Программирование, конструирование и 3D-моделирование',
+    bg: 'linear-gradient(135deg, #1d4ed8 0%, #38bdf8 100%)',
+    emoji: '🤖'
+  },
+  {
+    title: 'Спорт и танцы',
+    desc: 'Футбол, плавание, гимнастика и современные танцы',
+    bg: 'linear-gradient(135deg, #059669 0%, #34d399 100%)',
+    emoji: '⚽'
+  },
+  {
+    title: 'Творчество и музыка',
+    desc: 'Рисование, вокал, игра на инструментах и театр',
+    bg: 'linear-gradient(135deg, #7c3aed 0%, #f472b6 100%)',
+    emoji: '🎨'
+  },
+  {
+    title: 'Языки и наука',
+    desc: 'Английский язык, шахматы, ментальная арифметика',
+    bg: 'linear-gradient(135deg, #d97706 0%, #fbbf24 100%)',
+    emoji: '🚀'
+  }
 ]
 </script>
 
@@ -38,10 +58,43 @@ const categories = [
           to="/catalog"
           class="club-card feature-item"
         >
-          <div class="feature-icon">{{ cat.icon }}</div>
+          <div
+            :style="{ background: cat.bg }"
+            style="width: 100%; height: 136px; border-radius: 14px; margin-bottom: 14px; display: flex; align-items: center; justify-content: center; font-size: 52px; box-shadow: inset 0 -12px 24px rgba(0,0,0,0.08);"
+          >
+            {{ cat.emoji }}
+          </div>
           <h3>{{ cat.title }}</h3>
-          <p style="color: var(--text-muted); margin: 0;">{{ cat.desc }}</p>
+          <p>{{ cat.desc }}</p>
         </NuxtLink>
+      </div>
+    </section>
+
+    <!-- Блок 3 шагов -->
+    <section style="margin-top: 48px;">
+      <h2>Как это работает</h2>
+      <div class="features-grid">
+        <div class="club-card">
+          <div class="step-badge">Шаг 1</div>
+          <h3>Выберите секцию</h3>
+          <p>
+            Найдите подходящий кружок в каталоге по возрасту, категории и расписанию.
+          </p>
+        </div>
+        <div class="club-card">
+          <div class="step-badge">Шаг 2</div>
+          <h3>Заполните заявку</h3>
+          <p>
+            Укажите данные ребёнка или выберите сохранённый профиль в один клик.
+          </p>
+        </div>
+        <div class="club-card">
+          <div class="step-badge">Шаг 3</div>
+          <h3>Управляйте записями</h3>
+          <p>
+            Отслеживайте статус подтверждения и расписание в личном кабинете.
+          </p>
+        </div>
       </div>
     </section>
   </div>
