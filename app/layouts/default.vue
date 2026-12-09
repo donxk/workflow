@@ -14,7 +14,7 @@
     <div class="footer-links">
       <NuxtLink to="/catalog">Каталог</NuxtLink>
       <NuxtLink to="/bookings">Мои записи</NuxtLink>
-      <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+      <a href="https://github.com/donxk/workflow" target="_blank" rel="noopener noreferrer">GitHub</a>
     </div>
   </div>
 </footer>
