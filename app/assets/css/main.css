@@ -689,3 +689,31 @@ body {
     padding: 7px 6px;
   }
 }
+/* Аккуратные вторичные кнопки действий в админке */
+.btn-soft-success {
+  background-color: #ecfdf5;
+  color: #059669;
+  border: 1px solid #a7f3d0;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+.btn-soft-success:hover:not(:disabled) {
+  background-color: #d1fae5;
+  color: #047857;
+}
+
+.btn-soft-danger {
+  background-color: #fef2f2;
+  color: #dc2626;
+  border: 1px solid #fecaca;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 10px;
+}
+
+.btn-soft-danger:hover:not(:disabled) {
+  background-color: #fee2e2;
+  color: #b91c1c;
+}
