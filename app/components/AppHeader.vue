@@ -19,7 +19,7 @@ async function handleLogout() {
         <NuxtLink to="/catalog">Каталог</NuxtLink>
         <NuxtLink to="/bookings">Мои записи</NuxtLink>
         <NuxtLink to="/profile">Профиль</NuxtLink>
-        <NuxtLink v-if="(user as any)?.role === 'admin'" to="/admin">Админка</NuxtLink>
+        <NuxtLink v-if="(user as any)?.role === 'admin'" to="/admin">Админ-панель</NuxtLink>
       </nav>
 
       <div style="display: flex; align-items: center; gap: 12px">
