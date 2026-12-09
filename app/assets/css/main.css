@@ -5,10 +5,8 @@
   --text-muted: #64748b;
   --primary: #2563eb;
   --primary-hover: #1d4ed8;
-  --danger: #ef4444;
-  --danger-hover: #dc2626;
   --border: #e2e8f0;
-  --radius: 12px;
+  --radius: 14px;
   --shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
 }
 
@@ -27,7 +25,7 @@ body {
   -webkit-font-smoothing: antialiased;
 }
 
-/* Шапка и навигация */
+/* Шапка сайта в одну компактную линию */
 header {
   background: var(--surface);
   border-bottom: 1px solid var(--border);
@@ -37,15 +35,23 @@ header {
   box-shadow: 0 1px 4px rgba(15, 23, 42, 0.04);
 }
 
-header nav,
-nav {
+header > div,
+header nav {
   max-width: 1120px;
   margin: 0 auto;
-  padding: 14px 20px;
+  padding: 12px 20px;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 16px;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+nav {
+  padding: 0;
+  margin: 0;
+  justify-content: flex-start;
+  gap: 8px;
 }
 
 header a,
@@ -54,7 +60,7 @@ nav a {
   color: var(--text-muted);
   font-weight: 500;
   font-size: 15px;
-  padding: 6px 10px;
+  padding: 7px 12px;
   border-radius: 8px;
   transition: all 0.15s ease;
 }
@@ -67,38 +73,142 @@ nav a.router-link-active {
   background-color: #eff6ff;
 }
 
-/* Основной контейнер страниц */
+/* Основной контейнер */
 main {
   max-width: 1120px;
   margin: 0 auto;
   padding: 32px 20px 64px;
+  animation: fadeInUp 0.3s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
 }
 
 h1 {
   font-size: 28px;
   font-weight: 700;
-  margin: 0 0 20px;
+  margin: 0 0 18px;
   letter-spacing: -0.02em;
 }
 
 h2 {
-  font-size: 20px;
+  font-size: 21px;
   font-weight: 600;
-  margin: 0 0 14px;
+  margin: 0 0 16px;
 }
 
 h3 {
   font-size: 17px;
   font-weight: 600;
   margin: 0 0 8px;
+  color: var(--text);
 }
 
 p {
   margin: 0 0 12px;
 }
 
-a {
-  color: var(--primary);
+/* Главный баннер (Hero) */
+.hero-banner {
+  background: linear-gradient(135deg, #1d4ed8 0%, #3b82f6 55%, #0ea5e9 100%);
+  color: #ffffff;
+  padding: 44px 36px;
+  border-radius: 20px;
+  box-shadow: 0 14px 32px rgba(37, 99, 235, 0.2);
+}
+
+.hero-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 5px 14px;
+  border-radius: 999px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.hero-banner h1 {
+  font-size: 34px;
+  max-width: 640px;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+.hero-banner p {
+  font-size: 16px;
+  max-width: 580px;
+  opacity: 0.94;
+  margin-bottom: 24px;
+  color: #ffffff;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  background: #ffffff;
+  color: #1d4ed8;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.16);
+  color: #ffffff;
+  font-weight: 600;
+  font-size: 15px;
+  padding: 11px 20px;
+  border-radius: 10px;
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  transition: background 0.15s ease;
+}
+
+.btn-secondary:hover {
+  background: rgba(255, 255, 255, 0.26);
+}
+
+/* Сетка карточек направлений */
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.feature-item {
+  text-decoration: none;
+  color: inherit;
+  display: flex;
+  flex-direction: column;
+}
+
+.feature-icon {
+  font-size: 30px;
+  margin-bottom: 10px;
 }
 
 /* Карточки кружков, форм и записей */
@@ -108,11 +218,13 @@ a {
   border-radius: var(--radius);
   padding: 20px;
   box-shadow: var(--shadow);
-  transition: transform 0.15s ease, box-shadow 0.15s ease;
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
 }
 
 .club-card:hover {
-  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.09);
+  transform: translateY(-3px);
+  border-color: #bfdbfe;
+  box-shadow: 0 10px 24px rgba(37, 99, 235, 0.1);
 }
 
 .club-card img {
@@ -186,10 +298,6 @@ button:hover:not(:disabled) {
   background-color: var(--primary-hover);
 }
 
-button:active:not(:disabled) {
-  transform: translateY(1px);
-}
-
 button:disabled {
   opacity: 0.6;
   cursor: not-allowed;
@@ -213,8 +321,12 @@ li {
 }
 
 @media (max-width: 640px) {
-  h1 {
-    font-size: 24px;
+  .hero-banner {
+    padding: 32px 20px;
+  }
+
+  .hero-banner h1 {
+    font-size: 26px;
   }
 
   main {
