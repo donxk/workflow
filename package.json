@@ -1,0 +1,50 @@
+{
+  "name": "workflow",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare",
+    "contract:emit": "prisma contract emit",
+    "test": "vitest run",
+    "test:e2e": "playwright test",
+    "lint": "eslint .",
+    "format": "prettier --write \"app/**/*.{ts,vue}\" \"server/**/*.ts\"",
+    "typecheck": "nuxt typecheck"
+  },
+  "dependencies": {
+    "@libsql/client": "^0.18.0",
+    "@nuxt/eslint": "^1.17.0",
+    "@nuxt/image": "^2.2.1",
+    "@pinia/nuxt": "^1.0.3",
+    "@prisma/adapter-libsql": "^7.10.1",
+    "@prisma/client": "^6.19.3",
+    "@prisma/orm-mongo": "^8.0.0-rc.25",
+    "dotenv": "^18.0.10",
+    "eslint": "^10.16.0",
+    "lucide-vue-next": "^1.0.0",
+    "mongodb": "^7.9.1",
+    "nuxt": "^4.7.0",
+    "nuxt-auth-utils": "^0.6.2",
+    "pg": "^8.23.1",
+    "pinia": "^4.1.0",
+    "prisma": "^6.19.3",
+    "vue": "^3.5.45",
+    "vue-router": "^5.4.0",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2",
+    "@prisma/cli-engine": "^0.10.4",
+    "@types/node": "^26.6.11",
+    "@vitejs/plugin-vue": "^6.1.1",
+    "@vue/test-utils": "^2.6.0",
+    "happy-dom": "^21.0.4",
+    "prettier": "^3.10.2",
+    "vitest": "^5.1.2",
+    "vue-tsc": "^3.4.1"
+  }
+}
