@@ -21,7 +21,7 @@ app/
 ├── features/          # Бизнес-модули (bookings, children, clubs)
 │   ├── components/    # UI-компоненты модулей
 │   ├── composables/   # Реактивная логика (useClubs, useBookings)
-│   ├── services/      # Слой работы с API (\$fetch)
+│   ├── services/      # Слой работы с API ($fetch)
 │   └── types/         # TypeScript-интерфейсы и Type Guards
 ├── shared/            # Общие компоненты (BaseModal, BaseSelect) и утилиты
 ├── pages/             # Страницы (catalog, clubs/[id], bookings, admin, profile)
