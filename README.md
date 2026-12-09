@@ -78,10 +78,10 @@ npm run build            # Production-сборка
 ![Главная страница](public/screenshots/home.png)
 
 ### Каталог кружков
-![Каталог кружков](public/screenshots/catalog.png)
+![Каталог кружков](public/screenshots/club-detail.png)
 
 ### Карточка кружка и онлайн-запись
-![Карточка кружка](public/screenshots/club-detail.png)
+![Карточка кружка](public/screenshots/catalog.png)
 
 ### Личный кабинет
 ![Личный кабинет](public/screenshots/profile.png)
