@@ -643,3 +643,49 @@ body {
     gap: 14px;
   }
 }
+/* Аккуратная компактная шапка на мобильных экранах */
+@media (max-width: 768px) {
+  header > div {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 14px;
+    gap: 8px;
+  }
+
+  /* Логотип WorkFlow слева сверху */
+  header > div > a:first-child {
+    order: 1;
+    font-weight: 800;
+    font-size: 16px;
+    padding: 6px 10px;
+  }
+
+  /* Кнопки Войти / Регистрация справа сверху на той же строке */
+  header > div > div:last-child {
+    order: 2;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-left: auto;
+  }
+
+  /* Навигация на всю ширину второй строкой без лишних отступов */
+  header nav {
+    order: 3;
+    width: 100%;
+    padding: 4px 0 0;
+    margin: 0;
+    display: flex;
+    justify-content: space-between;
+    gap: 4px;
+  }
+
+  header nav a {
+    flex: 1;
+    text-align: center;
+    font-size: 13px;
+    padding: 7px 6px;
+  }
+}
